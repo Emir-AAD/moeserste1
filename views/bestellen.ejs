@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#0f2e21">
+<meta name="robots" content="noindex">
+<title>Bestellen – Moe's Kebap</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="58563b10-9635-4edf-86fc-e4c5e8b062d0"></script>
+<style>
+  :root{
+    --forest:#0f2e21; --moss:#1c4a34; --leaf-light:#d3e3a6;
+    --cream:#faf6ec; --cream-2:#eef1e2; --ink:#1a1a16;
+    --line:rgba(20,19,16,0.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Instrument Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;min-height:100vh;}
+  a{color:inherit;}
+  .wrap{max-width:480px;margin:0 auto;padding:28px 20px 40px;}
+  .logo{display:block;width:180px;margin:0 auto;}
+  .logo img{width:100%;height:auto;display:block;}
+  h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:40px;line-height:1.05;color:var(--forest);margin-top:28px;}
+  .lead{margin-top:6px;color:#4a4a42;font-size:16px;}
+  .options{margin-top:24px;display:flex;flex-direction:column;gap:12px;}
+  .option{display:flex;align-items:center;gap:14px;min-height:72px;padding:14px 18px;border-radius:10px;text-decoration:none;background:var(--forest);color:var(--cream);}
+  .option:focus-visible{outline:3px solid var(--moss);outline-offset:3px;}
+  .option-text{flex:1;min-width:0;}
+  .option-title{display:block;font-size:19px;font-weight:700;}
+  .option-sub{display:block;font-size:14px;color:var(--leaf-light);}
+  .option svg{width:22px;height:22px;flex-shrink:0;color:var(--leaf-light);}
+  .option.call{background:var(--cream-2);color:var(--forest);border:2px solid var(--forest);}
+  .option.call .option-sub{color:var(--moss);}
+  .option.call svg{color:var(--forest);}
+  .note{margin-top:12px;font-size:13px;color:#5a5a50;}
+  .menu-link{display:inline-block;margin-top:22px;font-weight:600;color:var(--moss);font-size:15px;}
+  .info{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:18px;}
+  .info h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:22px;color:var(--forest);}
+  .hours{margin-top:6px;width:100%;border-collapse:collapse;font-size:15px;}
+  .hours td{padding:2px 0;}
+  .hours td:last-child{text-align:right;font-weight:600;}
+  .address{margin-top:6px;font-size:15px;}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="logo" href="/" aria-label="Zur Startseite von Moe's Kebap"><img src="/logo-transparent.png" alt="Moe's Kebap" width="600" height="144"></a>
+
+    <h1>Jetzt bestellen</h1>
+    <p class="lead">Liefern lassen oder selbst abholen.</p>
+
+    <div class="options">
+      <a class="option" href="https://www.lieferando.de/speisekarte/moes-kebap" target="_blank" rel="noopener" data-umami-event="bestellen-lieferando">
+        <span class="option-text"><span class="option-title">Lieferando</span><span class="option-sub">Liefern lassen</span></span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="option" href="https://www.ubereats.com/de/store/moe%E2%80%98s-kebap/ax8QAVj6U5qWF6x8hrSWng" target="_blank" rel="noopener" data-umami-event="bestellen-ubereats">
+        <span class="option-text"><span class="option-title">Uber Eats</span><span class="option-sub">Liefern lassen</span></span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="option call" href="tel:+491627167185" data-umami-event="bestellen-anruf">
+        <span class="option-text"><span class="option-title">0162 7167185</span><span class="option-sub">Anrufen und selbst abholen</span></span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5c0 8 7 15 15 15l3-4-6-3-2 2c-2-1-4-3-5-5l2-2-3-6-4 3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <p class="note">Bei Lieferando und Uber Eats können die Preise von denen im Laden abweichen.</p>
+
+    <a class="menu-link" href="/#speisekarte" data-umami-event="bestellen-karte">Ganze Karte mit Ladenpreisen ansehen</a>
+
+    <div class="info">
+      <section>
+        <h2>Wann wir da sind</h2>
+        <table class="hours">
+          <% hours.forEach(function(h) { %>
+            <tr><td><%= h.day_name %></td><td><%= h.closed ? 'Ruhetag' : h.opens + ' – ' + h.closes %></td></tr>
+          <% }) %>
+        </table>
+      </section>
+      <section>
+        <h2>Hier findest du uns</h2>
+        <p class="address">Maria-Probst-Straße 18<br>80939 München</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

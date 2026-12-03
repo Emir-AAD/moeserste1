@@ -108,6 +108,17 @@ app.get('/', async (req, res) => {
   }
 });
 
+// --- Bestellseite: Ziel des QR-Codes auf dem Flyer ---
+app.get('/bestellen', async (req, res) => {
+  try {
+    const { rows: hours } = await pool.query('SELECT * FROM hours ORDER BY day_of_week');
+    res.render('bestellen', { hours });
+  } catch (err) {
+    console.error(err);
+    res.status(500).send('Etwas ist schiefgelaufen.');
+  }
+});
+
 // --- Admin: Login (keine Datenbank beteiligt, bleibt synchron) ---
 app.get('/admin/login', (req, res) => {
   res.render('admin-login', { error: null });
