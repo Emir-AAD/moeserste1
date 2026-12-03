@@ -108,6 +108,12 @@ app.get('/', async (req, res) => {
   }
 });
 
+// --- Kurzlink für den QR-Code auf dem allgemeinen Flyer ---
+// Kurze Adresse = kleinerer, besser lesbarer QR-Code. Leitet weiter und markiert den Besuch für Umami.
+app.get('/f', (req, res) => {
+  res.redirect(302, '/bestellen?utm_source=flyer-allgemein');
+});
+
 // --- Bestellseite: Ziel des QR-Codes auf dem Flyer ---
 app.get('/bestellen', async (req, res) => {
   try {
